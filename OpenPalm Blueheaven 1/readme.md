@@ -31,7 +31,7 @@ Control presentation slides, a classroom timer, and video playback with simple h
 
 ```mermaid
 flowchart LR
-    A[📷 Logitech webcam] --> B[🖐️ MediaPipe gesture recognition]
+    A[📷 Webcam] --> B[🖐️ MediaPipe gesture recognition]
     B --> C[🖥️ Gesture label in terminal]
     C --> D[🎛️ Control mapping]
     D --> E[📊 Slides]
