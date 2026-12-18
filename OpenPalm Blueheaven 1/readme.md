@@ -1,14 +1,10 @@
 <div align="center">
 
-# 🖐️ OpenPalm Blueheaven 1
+# OpenPalm Blueheaven 1
 
 ### Hands-free classroom controls
 
 Control presentation slides, a classroom timer, and video playback with simple hand gestures.
-
-![Status](https://img.shields.io/badge/status-prototype-blue)
-![Platform](https://img.shields.io/badge/platform-Windows%20Pi%205-red)
-![Processing](https://img.shields.io/badge/video-processed%20locally-brightgreen)
 
 </div>
 
